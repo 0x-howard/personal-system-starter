@@ -2,6 +2,8 @@
 .DS_Store
 ._*
 Thumbs.db
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
 
 # 密钥与敏感配置（绝对不能传上网）
 *key*.json

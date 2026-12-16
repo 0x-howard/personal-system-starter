@@ -4,6 +4,13 @@
 
 ---
 
+## 0. 笔记与阅读载体：Obsidian（推荐）
+
+- **官网下载**：https://obsidian.md/（免费，纯本地 Markdown 文件，不绑云端）
+- **怎么配合**：用户打开 Obsidian，选择「打开本地仓库（Open folder as vault）」指向本文件夹即可。AI 在后台读写这些 Markdown 文件，用户在 Obsidian 里随时舒服地翻看、全文搜索、看双链关系、或直接手动修改。
+
+---
+
 ## 1. 网页消费、购物、高德足迹、自媒体：Ego Lite
 
 - **官网下载**：https://lite.ego.app/
